@@ -1,0 +1,124 @@
+OFED-internal-24.07-0.6.1:
+
+clusterkit:
+mlnx_ofed_clusterkit/clusterkit-1.14.462-1.src.rpm
+
+dpcp:
+/sw/release/sw_acceleration/dpcp/dpcp-1.1.49-1.src.rpm
+
+fwctl:
+https://git-nbu.nvidia.com/r/a/mlnx_ofed/mlnx-ofa_kernel-4.0.git mlnx_ofed_24_07
+commit 51d9270cf01b5aaad07d70e42eba87dae4cafd8a
+hcoll:
+mlnx_ofed_hcol/hcoll-4.8.3228-1.src.rpm
+
+ibarr:
+https://github.com/Mellanox/ip2gid master
+commit 44ac1948d0d604c723bc36ade0af02c54e7fc7d2
+ibdump:
+https://github.com/Mellanox/ibdump master
+commit d0a4f5aabf21580bee9ba956dfff755b1dd335c3
+ibsim:
+mlnx_ofed_ibsim/ibsim-0.12.tar.gz
+
+ibutils2:
+ibutils2/ibutils2-2.1.1-0.21800.MLNX20240804.ga4352587.tar.gz
+
+iser:
+https://git-nbu.nvidia.com/r/a/mlnx_ofed/mlnx-ofa_kernel-4.0.git mlnx_ofed_24_07
+commit 51d9270cf01b5aaad07d70e42eba87dae4cafd8a
+isert:
+https://git-nbu.nvidia.com/r/a/mlnx_ofed/mlnx-ofa_kernel-4.0.git mlnx_ofed_24_07
+commit 51d9270cf01b5aaad07d70e42eba87dae4cafd8a
+kernel-mft:
+mlnx_ofed_mft/kernel-mft-4.29.0-131.src.rpm
+
+knem:
+https://git-nbu.nvidia.com/r/a/mlnx_ofed/knem.git mellanox-master
+commit 0984cf2a2de70db5c6e6fff375b070eece37c39e
+libvma:
+vma/source_rpms//libvma-9.8.60-1.src.rpm
+
+libxlio:
+/sw/release/sw_acceleration/xlio/libxlio-3.31.2-1.src.rpm
+
+mlnx-dpdk:
+https://github.com/Mellanox/dpdk.org mlnx_dpdk_22.11_last_stable
+commit 7636f8a75042528dba5873cfac9dde05f3044bec
+
+mlnx-en:
+https://git-nbu.nvidia.com/r/a/mlnx_ofed/mlnx-ofa_kernel-4.0.git mlnx_ofed_24_07
+commit 51d9270cf01b5aaad07d70e42eba87dae4cafd8a
+
+mlnx-ethtool:
+https://git-nbu.nvidia.com/r/a/mlnx_ofed/ethtool.git mlnx_ofed_24_07
+commit 557f0ec6d8c6dc9feea69e22e078029e53eb00fd
+mlnx-iproute2:
+https://git-nbu.nvidia.com/r/a/mlnx_ofed/iproute2.git mlnx_ofed_24_07
+commit 38f1b11400ecb0e5873f61a464273099ce2023ff
+mlnx-nfsrdma:
+https://git-nbu.nvidia.com/r/a/mlnx_ofed/mlnx-ofa_kernel-4.0.git mlnx_ofed_24_07
+commit 51d9270cf01b5aaad07d70e42eba87dae4cafd8a
+mlnx-nvme:
+https://git-nbu.nvidia.com/r/a/mlnx_ofed/mlnx-ofa_kernel-4.0.git mlnx_ofed_24_07
+commit 51d9270cf01b5aaad07d70e42eba87dae4cafd8a
+mlnx-ofa_kernel:
+https://git-nbu.nvidia.com/r/a/mlnx_ofed/mlnx-ofa_kernel-4.0.git mlnx_ofed_24_07
+commit 51d9270cf01b5aaad07d70e42eba87dae4cafd8a
+
+mlnx-tools:
+https://github.com/Mellanox/mlnx-tools mlnx_ofed
+commit 6e00cb0f7354d415e3fdde991c87557fd204e110
+mlx-steering-dump:
+https://github.com/Mellanox/mlx_steering_dump mlnx_ofed_23_04
+commit fc616d9a8f62113b0da6fc5a8948b11177d8461e
+mpitests:
+mlnx_ofed_mpitest/mpitests-3.2.24-2ffc2d6.src.rpm
+
+multiperf:
+https://git-nbu.nvidia.com/r/a/Performance/multiperf rdma-core-support
+commit d3fad92dc6984e43cc5377ba0a3126808432ce2d
+ofed-docs:
+https://git-nbu.nvidia.com/r/a/mlnx_ofed/ofed-docs.git mlnx_ofed-4.0
+commit 3d1b0afb7bc190ae5f362223043f76b2b45971cc
+
+openmpi:
+mlnx_ofed_ompi_1.8/openmpi-4.1.7a1-1.src.rpm
+
+opensm:
+mlnx_ofed_opensm/opensm-5.20.0.MLNX20240804.ef1f438a.tar.gz
+
+openvswitch:
+https://gitlab-master.nvidia.com/sdn/ovs doca_2_6
+commit 1a6f66e13713ff5c6861a540c6e014f8cd76c139
+perftest:
+mlnx_ofed_perftest/perftest-24.07.0-0.44.g57725f2.tar.gz
+
+rdma-core:
+https://git-nbu.nvidia.com/r/a/mlnx_ofed/rdma-core.git mlnx_ofed_24_07
+commit 1018f196dd0004464a8c986f5a9bebc1b03baa0a
+rshim:
+/sw_mc_soc_release/packages//rshim-2.0.41-0.g5e402e1.src.rpm
+
+sharp:
+mlnx_ofed_sharp/sharp-3.8.0.MLNX20240804.aaa5caab.tar.gz
+
+sockperf:
+sockperf/sockperf-3.10-0.git5ebd327da983.src.rpm
+
+srp:
+https://git-nbu.nvidia.com/r/a/mlnx_ofed/mlnx-ofa_kernel-4.0.git mlnx_ofed_24_07
+commit 51d9270cf01b5aaad07d70e42eba87dae4cafd8a
+ucx:
+mlnx_ofed_ucx/ucx-1.17.0-1.src.rpm
+
+xpmem-lib:
+/sw/release/mlnx_ofed/IBHPC/OFED-internal-23.10-0.5.5/SRPMS/xpmem-lib-2.7-0.2310055.src.rpm
+
+xpmem:
+https://git-nbu.nvidia.com/r/a/mlnx_ofed/xpmem.git mellanox-master
+commit d3cc5b69e3363b14366c439d90fd33ded8c8da8f
+ofed-scripts:
+https://git-nbu.nvidia.com/r/a/ofed_scripts.git mlnx_ofed_24_07
+commit 8cf5a15a2dcbf9b0bd8717da061bee2557f71af8
+
